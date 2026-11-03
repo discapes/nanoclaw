@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NanoClaw · Messages</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>NanoClaw <span>/ messages</span></h1>
+        <p>store/messages.db <span class="badge">Read only</span></p>
+      </div>
+      <button id="refresh" type="button">Refresh</button>
+    </header>
+    <main>
+      <form id="filters" role="search">
+        <label class="search"
+          >Search<input
+            name="q"
+            type="search"
+            placeholder="Message text or sender…"
+            maxlength="500"
+        /></label>
+        <label
+          >Chat<select name="chat">
+            <option value="">All chats</option>
+          </select></label
+        >
+        <label
+          >Messages<select name="kind">
+            <option value="">Everyone</option>
+            <option value="human">Human</option>
+            <option value="bot">Bot</option>
+          </select></label
+        >
+        <label>From (UTC)<input name="from" type="date" /></label
+        ><label>Through (UTC)<input name="to" type="date" /></label>
+        <label
+          >Order<select name="order">
+            <option value="desc">Newest first</option>
+            <option value="asc">Oldest first</option>
+          </select></label
+        >
+        <button type="submit">Search</button
+        ><button type="button" id="clear-filters">Clear</button>
+      </form>
+      <div class="toolbar">
+        <p id="status" role="status" aria-live="polite">Loading messages…</p>
+        <nav aria-label="Pagination">
+          <button id="prev">← Previous</button><span id="page"></span
+          ><button id="next">Next →</button>
+        </nav>
+      </div>
+      <section id="messages" aria-label="Messages"></section>
+      <footer>
+        Times shown in your local timezone. Select a message’s details to see
+        its IDs.
+      </footer>
+    </main>
+  </body>
+</html>

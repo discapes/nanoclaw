@@ -14,7 +14,8 @@
     "setup": "tsx setup/index.ts",
     "auth": "tsx src/whatsapp-auth.ts",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "browse:messages": "node scripts/message-browser/server.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
