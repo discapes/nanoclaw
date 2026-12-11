@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
-    "better-sqlite3": "^12.8.0",
+    "better-sqlite3": "^13.0.0",
     "cron-parser": "^5.5.0",
     "grammy": "^1.41.1",
     "pino": "^10.3.1",
@@ -29,14 +29,14 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
-    "@types/better-sqlite3": "^7.6.13",
-    "@types/node": "^25.5.0",
-    "@vitest/coverage-v8": "^4.1.1",
+    "@types/better-sqlite3": "^9.0.0",
+    "@types/node": "^26.0.0",
+    "@vitest/coverage-v8": "^5.0.0",
     "husky": "^9.1.7",
     "prettier": "^3.8.1",
     "tsx": "^4.21.0",
-    "typescript": "^6.0.2",
-    "vitest": "^4.1.1"
+    "typescript": "^7.0.0",
+    "vitest": "^5.0.0"
   },
   "engines": {
     "node": ">=20"
